@@ -51,6 +51,18 @@ const resources = [
     link: 'https://drive.google.com/drive/folders/1h4WfnfYkcGE-MLdzKbkVfKknS-vwIrUB',
     visi: true,
   },
+  {
+    title: 'CSE Drive HUELs',
+    description: 'Acad Hub for CSE HUELs ',
+    link: 'https://drive.google.com/drive/folders/12Sn4IM2NPO3RKXs241kjWne5Kd2oG9F4',
+    visi: true,
+  },
+  {
+    title: 'CSE Drive DS',
+    description: 'Acad Hub for Data Science Minor ',
+    link: 'https://drive.google.com/drive/folders/1nLgAYV4zRIB454BuwNBHgZ_qbmjEFRb9',
+    visi: true,
+  },
 ];
 
 export default function ResourcesPage() {
