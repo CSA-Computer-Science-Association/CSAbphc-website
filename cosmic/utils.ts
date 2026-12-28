@@ -6,6 +6,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export const getFormattedDateFromString = (inputDate: string) => {
+  if (!inputDate) return '';
   const dateParts = inputDate.split('-');
 
   const year = parseInt(dateParts[0]);
