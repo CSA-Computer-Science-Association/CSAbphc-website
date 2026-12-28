@@ -135,9 +135,10 @@ const MapComponent = () => {
             worldCopyJump={false}
           >
             <TileLayer
-              attribution='&copy; <a href="https://carto.com/">CARTO</a>'
-              url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+              attribution='&copy; <a href="https://openstreetmap.org">OpenStreetMap</a> &copy; <a href="https://carto.com">CARTO</a>'
+              url={`https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=${process.env.NEXT_PUBLIC_CARTO_API_KEY}`}
             />
+
             {Object.entries(locationAcc).map(([coords, people]) => {
               const [lat, lng] = coords.split('x').map(Number); // decode the coordinates from the key, delimited by 'x'
 
